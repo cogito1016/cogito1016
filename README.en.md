@@ -3,7 +3,8 @@
 <a href="https://cogito1016.github.io/en/about/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg"><img src="assets/hero-en-light.svg" alt="Jayden (Jaehyeong Kim) · Backend Developer" width="100%"></picture></a>
 
 #### `~/blog` &nbsp;<sub><a href="https://cogito1016.github.io/en/">all posts</a> · <a href="https://cogito1016.github.io/en/feed.xml">RSS</a></sub>
-<!-- BLOG-POST-LIST:START -->- <code>2026.12.11</code>&nbsp; [Why I Switched AI Coding Tools Twice: From Claude to Codex, and Back to Claude](https://cogito1016.github.io/en/ai-tool/switching-ai-coding-tools/)
+<!-- BLOG-POST-LIST:START -->
+- <code>2026.12.11</code>&nbsp; [Why I Switched AI Coding Tools Twice: From Claude to Codex, and Back to Claude](https://cogito1016.github.io/en/ai-tool/switching-ai-coding-tools/)
 - <code>2026.12.10</code>&nbsp; [I Open-Sourced My Mac Side Panel, and Sent My First Open-Source PR](https://cogito1016.github.io/en/open-source/jaydash-first-open-source/)
 - <code>2025.09.02</code>&nbsp; [The MySQL UPDATE Trap: Multi-Column Updates Are Applied in Order](https://cogito1016.github.io/en/db/the-trap-of-the-mysql-update-set-statement/)
 - <code>2025.08.12</code>&nbsp; [Build Fast, or Learn Properly? The Dilemma of Developing with AI](https://cogito1016.github.io/en/ai-tool/ai-development-dilemma-productivity-vs-learning/)

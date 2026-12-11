@@ -37,6 +37,7 @@ jobs:
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://cogito1016.github.io/rss.xml"
+          tag_post_pre_newline: true
           readme_path: ./README.md
           max_post_count: 5
           date_format: "yyyy.mm.dd"
@@ -46,6 +47,7 @@ jobs:
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://cogito1016.github.io/en/feed.xml"
+          tag_post_pre_newline: true
           readme_path: ./README.en.md
           max_post_count: 5
           date_format: "yyyy.mm.dd"
