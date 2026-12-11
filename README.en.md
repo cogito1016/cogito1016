@@ -9,6 +9,7 @@
 - <code>2025.09.02</code>&nbsp; [The MySQL UPDATE Trap: Multi-Column Updates Are Applied in Order](https://cogito1016.github.io/en/db/the-trap-of-the-mysql-update-set-statement/)
 - <code>2025.08.12</code>&nbsp; [Build Fast, or Learn Properly? The Dilemma of Developing with AI](https://cogito1016.github.io/en/ai-tool/ai-development-dilemma-productivity-vs-learning/)
 - <code>2025.07.08</code>&nbsp; [A Backend Developer Ships a Production Frontend App in 2.5 Days with Claude Code and Figma MCP](https://cogito1016.github.io/en/ai-tool/backend-developer-builds-react-app-with-claude-code-and-figma-mcp/)
+
 <!-- BLOG-POST-LIST:END -->
 
 #### `~/activity`
