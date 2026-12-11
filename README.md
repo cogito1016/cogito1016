@@ -9,6 +9,7 @@
 - <code>2025.09.02</code>&nbsp; [MySQL UPDATE문의 함정, MYSQL 다중 컬럼 업데이트는 순차적으로 진행된다.](https://cogito1016.github.io/db/the-trap-of-the-mysql-update-set-statement/)
 - <code>2025.08.12</code>&nbsp; [빠르게 만들 것인가, 제대로 배울 것인가 - AI와 함께하는 개발의 딜레마](https://cogito1016.github.io/ai-tool/ai-development-dilemma-productivity-vs-learning/)
 - <code>2025.07.08</code>&nbsp; [백엔드개발자, Claude Code와 Figma MCP로 2.5일만에 실무 프론트 앱 배포하다](https://cogito1016.github.io/ai-tool/backend-developer-builds-react-app-with-claude-code-and-figma-mcp/)
+
 <!-- BLOG-POST-LIST:END -->
 
 #### `~/activity`
