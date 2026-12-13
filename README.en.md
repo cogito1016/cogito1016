@@ -4,11 +4,11 @@
 
 #### `~/blog` &nbsp;<sub><a href="https://cogito1016.github.io/en/">all posts</a> · <a href="https://cogito1016.github.io/en/feed.xml">RSS</a></sub>
 <!-- BLOG-POST-LIST:START -->
+- <code>2026.12.13</code>&nbsp; [Why We Decided to Merge Our Delivery Microservice Back In](https://cogito1016.github.io/en/architecture/msa-split-and-merge-back/)
 - <code>2026.12.11</code>&nbsp; [Why I Switched AI Coding Tools Twice: From Claude to Codex, and Back to Claude](https://cogito1016.github.io/en/ai-tool/switching-ai-coding-tools/)
 - <code>2026.12.10</code>&nbsp; [I Open-Sourced My Mac Side Panel, and Sent My First Open-Source PR](https://cogito1016.github.io/en/open-source/jaydash-first-open-source/)
 - <code>2025.09.02</code>&nbsp; [The MySQL UPDATE Trap: Multi-Column Updates Are Applied in Order](https://cogito1016.github.io/en/db/the-trap-of-the-mysql-update-set-statement/)
 - <code>2025.08.12</code>&nbsp; [Build Fast, or Learn Properly? The Dilemma of Developing with AI](https://cogito1016.github.io/en/ai-tool/ai-development-dilemma-productivity-vs-learning/)
-- <code>2025.07.08</code>&nbsp; [A Backend Developer Ships a Production Frontend App in 2.5 Days with Claude Code and Figma MCP](https://cogito1016.github.io/en/ai-tool/backend-developer-builds-react-app-with-claude-code-and-figma-mcp/)
 
 <!-- BLOG-POST-LIST:END -->
 
