@@ -4,11 +4,11 @@
 
 #### `~/blog` &nbsp;<sub><a href="https://cogito1016.github.io/">전체 글</a> · <a href="https://cogito1016.github.io/rss.xml">RSS</a></sub>
 <!-- BLOG-POST-LIST:START -->
+- <code>2026.12.16</code>&nbsp; [기준이 없을 때, 주장 대신 근거로: 첫 오픈소스 PR이 머지되기까지](https://cogito1016.github.io/open-source/evidence-not-argument/)
 - <code>2026.12.13</code>&nbsp; [설거지하면서 AI에게 일 시키기: 다음 병목은 인터페이스다](https://cogito1016.github.io/ai-tool/voice-is-the-next-interface/)
 - <code>2026.12.13</code>&nbsp; [MSA로 나눴던 배송 앱을 다시 합치기로 한 이유](https://cogito1016.github.io/architecture/msa-split-and-merge-back/)
 - <code>2026.12.11</code>&nbsp; [AI 코딩 도구를 두 번 갈아탄 이유: 클로드에서 코덱스로, 그리고 다시 클로드로](https://cogito1016.github.io/ai-tool/switching-ai-coding-tools/)
 - <code>2026.12.10</code>&nbsp; [내 맥 사이드 패널을 오픈소스로 공개하고, 첫 오픈소스 PR까지 올려보았다](https://cogito1016.github.io/open-source/jaydash-first-open-source/)
-- <code>2025.09.02</code>&nbsp; [MySQL UPDATE문의 함정, MYSQL 다중 컬럼 업데이트는 순차적으로 진행된다.](https://cogito1016.github.io/db/the-trap-of-the-mysql-update-set-statement/)
 
 <!-- BLOG-POST-LIST:END -->
 
