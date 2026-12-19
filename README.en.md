@@ -4,11 +4,11 @@
 
 #### `~/blog` &nbsp;<sub><a href="https://cogito1016.github.io/en/">all posts</a> · <a href="https://cogito1016.github.io/en/feed.xml">RSS</a></sub>
 <!-- BLOG-POST-LIST:START -->
+- <code>2026.12.19</code>&nbsp; [Designing an In-House AI Coding Agent: From Slack Request to PR Approval](https://cogito1016.github.io/en/ai-tool/ai-coding-agent-adoption-design/)
 - <code>2026.12.16</code>&nbsp; [When There&#39;s No Rule Yet, Bring Evidence, Not Arguments: Getting My First Open-Source PR Merged](https://cogito1016.github.io/en/open-source/evidence-not-argument/)
 - <code>2026.12.13</code>&nbsp; [Putting AI to Work While Doing the Dishes: The Next Bottleneck Is the Interface](https://cogito1016.github.io/en/ai-tool/voice-is-the-next-interface/)
 - <code>2026.12.13</code>&nbsp; [Why We Decided to Merge Our Delivery Microservice Back In](https://cogito1016.github.io/en/architecture/msa-split-and-merge-back/)
 - <code>2026.12.11</code>&nbsp; [Why I Switched AI Coding Tools Twice: From Claude to Codex, and Back to Claude](https://cogito1016.github.io/en/ai-tool/switching-ai-coding-tools/)
-- <code>2026.12.10</code>&nbsp; [I Open-Sourced My Mac Side Panel, and Sent My First Open-Source PR](https://cogito1016.github.io/en/open-source/jaydash-first-open-source/)
 
 <!-- BLOG-POST-LIST:END -->
 
