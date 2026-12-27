@@ -4,11 +4,11 @@
 
 #### `~/blog` &nbsp;<sub><a href="https://cogito1016.github.io/">전체 글</a> · <a href="https://cogito1016.github.io/rss.xml">RSS</a></sub>
 <!-- BLOG-POST-LIST:START -->
+- <code>2026.12.27</code>&nbsp; [개발자 주간 보안·AI 도구 브리핑: PyPI 악성 배포, Temurin CI 침해, Claude 5.6 &lpar;2026년 12월 21~27일&rpar;](https://cogito1016.github.io/weekly/weekly-briefing-2026-12-27/)
 - <code>2026.12.19</code>&nbsp; [사내 AI 코딩 에이전트 도입 설계: Slack 요청부터 PR 승인까지](https://cogito1016.github.io/ai-tool/ai-coding-agent-adoption-design/)
 - <code>2026.12.16</code>&nbsp; [기준이 없을 때, 주장 대신 근거로: 첫 오픈소스 PR이 머지되기까지](https://cogito1016.github.io/open-source/evidence-not-argument/)
 - <code>2026.12.13</code>&nbsp; [설거지하면서 AI에게 일 시키기: 다음 병목은 인터페이스다](https://cogito1016.github.io/ai-tool/voice-is-the-next-interface/)
 - <code>2026.12.13</code>&nbsp; [MSA로 나눴던 배송 앱을 다시 합치기로 한 이유](https://cogito1016.github.io/architecture/msa-split-and-merge-back/)
-- <code>2026.12.11</code>&nbsp; [AI 코딩 도구를 두 번 갈아탄 이유: 클로드에서 코덱스로, 그리고 다시 클로드로](https://cogito1016.github.io/ai-tool/switching-ai-coding-tools/)
 
 <!-- BLOG-POST-LIST:END -->
 
